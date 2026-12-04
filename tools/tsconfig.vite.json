@@ -1,0 +1,1 @@
+{"compilerOptions":{"composite":false,"noEmit":true,"outDir":"../dist/types/vite","rootDir":"../","tsBuildInfoFile":"../dist/types/vite/tsconfig.tsbuildinfo"},"exclude":[],"extends":"./tsconfig.base.json","include":["../vite.config.ts"]}
